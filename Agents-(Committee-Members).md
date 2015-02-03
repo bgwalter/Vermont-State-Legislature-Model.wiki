@@ -24,7 +24,7 @@ To simulate this, equations 1 and 2 from Weisbuch et. al. were used and slightly
 > ```   
 > where μ is the convergence parameter whose values may range from 0 to 0.5.
 
-For the purposes of this simulation, μ was changed to reflect the agent's uncertainty, which varies from agent to agent.
+For the purposes of this simulation, μ was changed to reflect the agent's [uncertainty](https://github.com/vpascow/Vermont-State-Legislature-Model/wiki/Objects#uncertainty), which varies from agent to agent.
 
 
 ### Belief hardening
