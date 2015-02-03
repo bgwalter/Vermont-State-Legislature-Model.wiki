@@ -1,7 +1,7 @@
 
 Every agent (committee member) has a series of attributes the denote their political ideology, their position on the committee, their friends, how influencial they are, etc.
 
-Agents are derived from the 'object' class which has the attributes 'opinion', 'uncertainty', and 'opinion segment'. Please refer to the object page for a detailed outline of each of those terms. 
+Agents are derived from the 'object' class which has the attributes 'opinion', 'uncertainty', and 'opinion segment'. Please refer to the [object page](https://github.com/vpascow/Vermont-State-Legislature-Model/wiki/Objects#object-class) for a detailed outline of each of those terms. 
 
 
 # Interaction
