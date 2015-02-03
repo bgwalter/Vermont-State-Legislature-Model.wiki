@@ -19,12 +19,12 @@ To simulate this, equations 1 and 2 from Weisbuch et. al. were used and slightly
 > Suppose that the two agents have opinion x and x'. (...)
 >
 > ```
->    x = x + mu * (x' - x)       (1)
->    x' = x' + mu * (x - x')     (2)
+>    x = x + μ * (x' - x)       (1)
+>    x' = x' + μ * (x - x')     (2)
 > ```   
-> where mu is the convergence parameter whose values may range from 0 to 0.5.
+> where μ is the convergence parameter whose values may range from 0 to 0.5.
 
-For the purposes of this simulation, mu was changed to reflect the agent's uncertainty, which varies from agent to agent.
+For the purposes of this simulation, μ was changed to reflect the agent's uncertainty, which varies from agent to agent.
 
 
 ### Belief hardening
