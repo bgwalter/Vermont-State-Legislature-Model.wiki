@@ -27,7 +27,7 @@ To simulate this, equations 1 and 2 from Weisbuch et. al. were used and slightly
 For the purposes of this simulation, μ was changed to reflect the agent's [uncertainty](https://github.com/vpascow/Vermont-State-Legislature-Model/wiki/Objects#uncertainty), which varies from agent to agent.
 
 
-### Belief hardening
+#### Belief hardening
 
 A future implementation will include the ability for agents to 'harden' their beliefs. Essentially, after each interaction with another agent, an agent becomes more certain in their beliefs and so their uncertainy value decreases, thus slimming their opinion segment. Please refer to section 5 (Threshold Dynamics) in Weisbuch et. al., particularlly equations 3 through 6, for more detail.
 
