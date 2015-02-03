@@ -1,0 +1,38 @@
+
+Every agent (committee member) has a series of attributes the denote their political ideology, their position on the committee, their friends, how influencial they are, etc.
+
+Agents are derived from the 'object' class which has the attributes 'opinion', 'uncertainty', and 'opinion segment'. Please refer to the object page for a detailed outline of each of those terms. 
+
+
+# Interaction
+
+## between agents
+
+The model for agent interaction was guided by a paper titled Meet, Discuss, and Segregate! by Gerard Weisbuch et. al. (2002). 
+
+From the above paper, it is assumed that agents that have similar opinions on a subject are willing to speak to one another and have influence over each other's opinions on said subject. It is also assumed that agents with very different viewpoints will fail to influence each other one way or another due to lack of common ground. 
+
+In this model, agents are 'similar in idealology' if their opinion segments overlap. When they interact with one another, the first step in the program is to check for this common ground. If it exists, they speak and both agents adjust their opinions to be closer to one another. Agents who are more certain in their opinions (smaller value of uncertainty) will change their opinions less with each interaction, as opposed to an agent who is very uncertain of their opinion and can easily be swayed.
+
+To simulate this, equations 1 and 2 from Weisbuch et. al. were used and slightly modified. From the paper:
+
+> Suppose that the two agents have opinion x and x'. (...)
+>
+> ```
+>    x = x + mu * (x' - x)       (1)
+>    x' = x' + mu * (x - x')     (2)
+> ```   
+> where mu is the convergence parameter whose values may range from 0 to 0.5.
+
+For the purposes of this simulation, mu was changed to reflect the agent's uncertainty, which varies from agent to agent.
+
+
+### Belief hardening
+
+A future implementation will include the ability for agents to 'harden' their beliefs. Essentially, after each interaction with another agent, an agent becomes more certain in their beliefs and so their uncertainy value decreases, thus slimming their opinion segment. Please refer to section 5 (Threshold Dynamics) in Weisbuch et. al., particularlly equations 3 through 6, for more detail.
+
+
+## with outside sources
+
+
+## with the bill
