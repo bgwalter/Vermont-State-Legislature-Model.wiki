@@ -15,4 +15,5 @@ this being the case, and creating these methods could identify opportunities for
 By modeling observational data captured from the legislature itself, we can begin to track the 'flow'
 of influence throughout the committee and quantify who is influencing who in their voting patterns
 and by how much. Once a reasonably accurate model is created, we can then start to change certain
-variables in a search for
+variables in a search for how to produce more democratic practices, if that turns out to be the most
+desirable outcome.
