@@ -1,0 +1,1 @@
+Brendon Walter. Advanced Workshop in CAPA, Bennington College. Fall 2014 - Spring 2015
