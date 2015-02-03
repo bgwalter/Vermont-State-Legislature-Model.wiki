@@ -51,3 +51,5 @@
 1. Smirnov, Oleg, and James H. Fowler. “Policy-Motivated Parties in Dynamic Political Competition.” Journal of Theoretical Politics 19, no. 1 (2007): 9–31.
 
 1. Sokolowski, Marla B. “Social Interactions in ‘Simple’ Model Systems.” Neuron 65, no. 6 (March 25, 2010): 780–94. doi:10.1016/j.neuron.2010.03.007.
+
+1. Weisbuch, Gérard, Guillaume Deffuant, Frédéric Amblard, and Jean-Pierre Nadal. “Meet, Discuss, and Segregate!” Complexity 7, no. 3 (2002): 55–63. doi:10.1002/cplx.10031.
