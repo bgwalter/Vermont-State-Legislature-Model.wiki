@@ -1,16 +1,18 @@
-# About
+# The Role and Flow of Influence in the Vermont State Legislature
+
+## About
 
 ### Rationale
 
-By making a computer model of a committee in the Vermont State Legislature, we can start to see
-and understand how committee members - especially higher ranking members - can influence the way
-other people vote and use the information to create more desirable systems.
+Committee chairs in the Vermont State Legislature have little formal power, yet they seem to wield a
+disproportionate amount of influence over committee members’ voting. This raises questions about
+how democratic the committees actually are in practice and what can be done to create a better
+structure. Lack of rigorous methods to investigate the effects of the role of committee Chair furthers
+this being the case, and creating these methods could identify opportunities for procedural reform.
 
 ### Mission
 
-Despite not having much formal power, the committee chairs of the Vermont State Legislature
-possess quite a bit of power over other members of the same committee. The result is that members
-seem to vote along the same lines as the chair, raising questions as to how democratic the committees
-really are. By making a computer model of one of the committees, I hope to figure out what this
-means and how we could introduce changes to make it more of a democratic system, if that turns out
-to be the desired outcome.
+By modeling observational data captured from the legislature itself, we can begin to track the 'flow'
+of influence throughout the committee and quantify who is influencing who in their voting patterns
+and by how much. Once a reasonably accurate model is created, we can then start to change certain
+variables in a search for
