@@ -1,3 +1,9 @@
+## Table of contents
+
+### 0. [Home](https://github.com/vpascow/Vermont-State-Legislature-Model/wiki)
+
+***
+
 ### 1. [Objects](https://github.com/vpascow/Vermont-State-Legislature-Model/wiki/Objects)
 
 #### 1.1 [Object Class](https://github.com/vpascow/Vermont-State-Legislature-Model/wiki/Objects#object-class)
