@@ -39,3 +39,7 @@
 ##### 3.3 [Discussion of the bill](https://github.com/vpascow/Vermont-State-Legislature-Model/wiki/Life-of-a-bill#discussion-of-the-bill)
 
 ##### 3.4 [Vote](https://github.com/vpascow/Vermont-State-Legislature-Model/wiki/Life-of-a-bill#vote)
+
+***
+
+#### 4. [Bibliography and references](https://github.com/vpascow/Vermont-State-Legislature-Model/wiki/Bibliography-and-references)
