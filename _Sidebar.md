@@ -26,6 +26,8 @@
 
 ###### 2.1.2 [with outside sources](https://github.com/vpascow/Vermont-State-Legislature-Model/wiki/Agents-%28Committee-Members%29#with-outside-sources)
 
+###### 2.1.2 [witnesses](https://github.com/vpascow/Vermont-State-Legislature-Model/wiki/Agents-%28Committee-Members%29#witnesses)
+
 ###### 2.1.3 [with the bill](https://github.com/vpascow/Vermont-State-Legislature-Model/wiki/Agents-%28Committee-Members%29#with-the-bill)
 
 ***
