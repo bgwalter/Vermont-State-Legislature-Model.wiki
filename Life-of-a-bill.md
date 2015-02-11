@@ -29,6 +29,7 @@ else return 1;
 
 # Witnesses (and other outside influences) 
 
+[More information about agent-witness interactions](https://github.com/vpascow/Vermont-State-Legislature-Model/wiki/Agents-%28Committee-Members%29#witnesses)
 
 # Discussion of the bill
 
