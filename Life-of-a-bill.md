@@ -16,11 +16,13 @@ The function describing how a committee member first feels about a bill is a sim
 
 One way to think of this is to imagine that the bill is comprised of 10 statements, each statement proposing something unique, and each statement holding equal weight to each other. When the member forms an opinion of '1', they agree with all 10 statements on the bill and would not change them. An opinion of '0'  would mean that they agree and would not change half of the 10 statements, but they would change the other 5. When their opinion is a negative number, they completely disagree with each statement and would change all of them. The larger the negative number, the more strongly they feel against the bill.
 
-The function to form this opinion is titled `formOpinion` and is in `Agent.cpp`. The equation used in the code are as follows:
+The function to form this opinion is titled `formOpinion` and is in `Agent.cpp`. The equation used in the code is as follows:
 
 ```c++
 1 - abs(billOpn - opn) / uncrtn
 ```
+
+where `billOpn` is the value of 'opinion' for the bill object, `opn` is the agent's opinion value, and `unctrn` is the agent's uncertainty value
 
 # Witnesses (and other outside influences) 
 
