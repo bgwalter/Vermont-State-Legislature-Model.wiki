@@ -34,5 +34,12 @@ A future implementation will include the ability for agents to 'harden' their be
 
 ## with outside sources
 
+#### Witnesses
+
+A witness holds an opinion that is represented as a number between -1 and 1. In this scenario, we're assuming that committee members will be more open minded when listening to witnesses and so to simulate this, the witness' uncertainty is automatically set to 1. As an example if a witness comes in with an opinion of -0.5, a somewhat conservative committee member with an opinion of 0.2 would be influenced by the witness despite their ideological differences, but someone who is much more conservative, say 0.8 (with an uncertainty of less than 0.3), would be so different from the witness that their opinion would remain unchanged.
+
+Witness-agent interaction is accomplished in a function (`talkToWitness()` in `Agent.cpp`) called by the agent. The function is identicle to agent-agent interaction, with the exception that the wtiness' opinion does not shift.
+
+The reasoning for the witness holding a steadfast opinion is that they are representing one point of view on the bill to the committe and are assumed to hold fast to their opinion throughout talking to the committee.
 
 ## with the bill
