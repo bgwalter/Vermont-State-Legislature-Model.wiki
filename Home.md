@@ -20,4 +20,4 @@ desirable outcome.
 
 ***
 
-[Bibliography and References](https://github.com/vpascow/Vermont-State-Legislature-Model/wiki/Bibliography-and-references)
+### [Bibliography and References](https://github.com/vpascow/Vermont-State-Legislature-Model/wiki/Bibliography-and-references)
